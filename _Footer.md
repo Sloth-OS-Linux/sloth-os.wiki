@@ -1,0 +1,1 @@
+Sloth OS · [Website](https://sloth-os-linux.github.io/) · [Download](https://sloth-os-linux.github.io/download.html) · [Discussions](https://github.com/Sloth-OS-Linux/sloth-os/discussions) · Something wrong on this page? Tell us in [Discussions](https://github.com/Sloth-OS-Linux/sloth-os/discussions).
