@@ -1,4 +1,4 @@
-<img src="images/sloth-logo.svg" width="120" align="right" alt="Sloth OS">
+<p align="center"><img src="images/sloth-logo.svg" width="140" alt="Sloth OS"></p>
 
 # Welcome to the Sloth OS wiki
 
