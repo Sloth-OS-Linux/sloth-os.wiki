@@ -56,6 +56,10 @@ if you missed it.
 
 ## 4. Install
 
+Since 2.2 the installer's first page checks the parts people notice (graphics, Wi-Fi, wired network, sound, the disk,
+Bluetooth, the camera) and says whether each one will work, with its name (*Details*). A laptop running on battery
+gets a reminder to plug in the charger first.
+
 The installer asks for your language, keyboard and time zone, your name and password, and where to install:
 
 - **The whole disk:** everything on it is erased.

@@ -3,6 +3,12 @@
 Every Sloth OS release, newest first. Already running Sloth OS? Every release comes as a normal update; no
 reinstall needed. The full notes of each are linked.
 
+## Sloth OS 2.2 (December 2026)
+
+Highlights: Proton 11; Everyday tools; Will everything work on this computer; On battery.
+
+[Release notes](https://github.com/Sloth-OS-Linux/sloth-os/blob/main/docs/releases/2.2.md) · [GitHub release](https://github.com/Sloth-OS-Linux/sloth-os/releases/tag/v2.2)
+
 ## Sloth OS 2.1 (November 2026)
 
 Highlights: Restore points; Every update in one place; The PIN in the security chip; The PIN opens your saved passwords; The PIN works everywhere; A child who can't sign in.
@@ -11,7 +17,7 @@ Highlights: Restore points; Every update in one place; The PIN in the security c
 
 ## Sloth OS 2.0 (November 2026)
 
-Highlights: Steam on the whole screen, like a game console; All your games in it; Steam's power menu works; One library for every game; Game mode; What's wrong with the game?.
+Highlights: Steam on the whole screen, like a game console; All your games in it; Steam's power menu works; One library for every game; Game mode; What's wrong with the game.
 
 [Release notes](https://github.com/Sloth-OS-Linux/sloth-os/blob/main/docs/releases/2.0.md) · [GitHub release](https://github.com/Sloth-OS-Linux/sloth-os/releases/tag/v2.0)
 

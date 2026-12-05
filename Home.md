@@ -6,7 +6,7 @@
 on Fedora Atomic and KDE Plasma, with its own look, its own settings app (Sloth Center) and a welcome wizard that
 installs the apps you choose. One rule guides it: **if you need the terminal, that's our fault.**
 
-- **Current release:** Sloth OS 2.1 ([what's new](Release-history))
+- **Current release:** Sloth OS 2.2 ([what's new](Release-history))
 - **Download:** [sloth-os-linux.github.io/download](https://sloth-os-linux.github.io/download.html)
 - **Website:** [sloth-os-linux.github.io](https://sloth-os-linux.github.io/)
 - **Questions and ideas:** [Discussions](https://github.com/Sloth-OS-Linux/sloth-os/discussions)

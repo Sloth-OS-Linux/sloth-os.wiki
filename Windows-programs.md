@@ -7,7 +7,8 @@ website's guide: [Windows apps](https://sloth-os-linux.github.io/windows-apps.ht
 ## How it works
 
 - Behind the scenes Sloth OS uses **Proton** (through umu-launcher), the same technology Steam uses for games, with
-  the system's Wine as a fallback, so an .exe starts even without internet.
+  the system's Wine as a fallback. Since 2.2 it is UMU-Proton 11 with its runtime, both already in the system, so an
+  .exe starts at once, even without internet.
 - **Each program gets its own space**, so a setting that helps one program can't break another.
 - Installed programs appear in the Start menu, and in Sloth Center → **Windows programs**, where you can start,
   repair, reinstall or remove them, and mark one as a game (then it shows on the Games page too).

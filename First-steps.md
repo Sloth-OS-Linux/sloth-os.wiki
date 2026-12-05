@@ -13,7 +13,8 @@ At the first sign-in, **Sloth Welcome** opens and asks a few questions. You can 
    that worked, anonymously. Off unless you say yes. See [Windows programs](Windows-programs#sharing-and-privacy).
 5. **Moving in:** if the computer also has Windows (or another Linux), Sloth Welcome offers to copy your Desktop,
    Documents, Pictures, Music, Videos and browser bookmarks. It only reads from the other system.
-6. **Your apps:** web browsers, office, music and video, chat, games, creativity. **Nothing is preinstalled and nothing
+6. **Your apps:** web browsers, everyday tools (since 2.2: calculator, photo viewer, PDF reader, paint, clock, weather,
+   camera, voice recorder, e-books, card games), office, music and video, chat, games, creativity. **Nothing is preinstalled and nothing
    is ticked by default**: pick what you want, and Sloth Welcome installs it with a progress bar. Game launchers made
    for Windows (Battle.net, EA app, Ubisoft Connect, Rockstar) are downloaded and then installed one by one at the end,
    just like on Windows.
