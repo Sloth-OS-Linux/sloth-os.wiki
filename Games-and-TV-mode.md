@@ -14,6 +14,13 @@ Pick them in Sloth Welcome → Games:
 - Windows launchers: **Battle.net**, **EA app**, **Ubisoft Connect**, **Rockstar Games Launcher**. They install like
   on Windows, and run as [Windows programs](Windows-programs).
 
+## Games on another drive
+
+Since 2.3, Steam, Heroic, Lutris and Bottles see every drive in the computer and USB drives too, so a game library
+can be on any of them. Sloth Center → Games → **Drives for games** gives Steam a library on another drive in a click,
+and **Move all games here** moves every installed Steam game there with one progress bar. Other apps reach your
+drives only through the Open and Save windows, which keeps your files safe from them.
+
 ## One library: Sloth Center → Games
 
 Every game in one place, with its cover and a **Play** button: Steam, Heroic, Flatpak games and Windows games. For

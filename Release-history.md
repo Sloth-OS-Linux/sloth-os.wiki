@@ -3,6 +3,12 @@
 Every Sloth OS release, newest first. Already running Sloth OS? Every release comes as a normal update; no
 reinstall needed. The full notes of each are linked.
 
+## Sloth OS 2.3 (December 2026)
+
+Highlights: Apps on another drive; Drives for games; Move all games here; The game launchers see every drive; Warnings in time (a full disk, a failing drive, an app that can't start).
+
+[Release notes](https://github.com/Sloth-OS-Linux/sloth-os/blob/main/docs/releases/2.3.md) · [GitHub release](https://github.com/Sloth-OS-Linux/sloth-os/releases/tag/v2.3)
+
 ## Sloth OS 2.2 (December 2026)
 
 Highlights: Proton 11; Everyday tools; Will everything work on this computer; On battery.

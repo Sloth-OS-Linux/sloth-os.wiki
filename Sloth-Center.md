@@ -39,7 +39,7 @@ own language.
 | **System status** | A health check-up, the network and Wi-Fi checked step by step, a log to save for help |
 | **Printers and scanners** | Printers show up by themselves; a test page |
 | **Drivers and hardware** | Graphics (NVIDIA set up by itself), controllers, display and sound profiles |
-| **Disks** | What uses the space, disk health, network folders (NAS), sharing a folder at home, cleaning up, bringing files over from Windows or another Linux |
+| **Disks** | What uses the space, moving the apps to another drive when the system disk is full, disk health, network folders (NAS), sharing a folder at home, cleaning up, bringing files over from Windows or another Linux |
 | **File backup** | Hourly saved states of your files ("Previous versions"), backups to an external drive, your settings in a file |
 | **Reset this PC** | Start over without a USB stick: keep your files, or remove everything |
 | **Help and feedback** | The common problems answered offline, remote help from someone you know (RustDesk), Feedback to the developers |

@@ -35,6 +35,13 @@ Sloth Center → Windows programs can **repair** or **reinstall** it. Games → 
 players could run it, and why not if it is blocked. See [Windows programs](Windows-programs) and
 [Games and TV mode](Games-and-TV-mode).
 
+## The disk is full, or the apps' drive is missing
+
+When the system disk is getting full, a notification offers **Clean up…** (what can go, already measured) and moving
+the apps to a bigger drive (Sloth Center → Disks → Where apps are stored). If the drive with the apps is unplugged,
+the computer still starts, and a red card on Disks says what happened: plug it back in and restart, or choose
+**Forget that drive**. An app that can't start because a part is missing gets a **Repair** button on the Apps page.
+
 ## No sound, or the wrong speaker
 
 Sloth Center → Drivers and hardware → Sound: choose the speakers or headphones, play a test sound, test the
