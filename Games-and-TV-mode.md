@@ -21,6 +21,18 @@ can be on any of them. Sloth Center → Games → **Drives for games** gives Ste
 and **Move all games here** moves every installed Steam game there with one progress bar. Other apps reach your
 drives only through the Open and Save windows, which keeps your files safe from them.
 
+## Game clips
+
+Since 2.4, like the Game Bar on Windows. Turn it on in Sloth Center → Games → **Game clips** (it installs GPU Screen
+Recorder once). While a game runs, **Meta+Alt+G** saves its last moments (15 seconds to 2 minutes, you choose) and
+**Meta+Alt+V** starts and stops a recording. The videos go to Videos, named after the game. The graphics card does
+the encoding, so the game stays fast.
+
+## Mods
+
+Sloth Center → Games → **Mods** installs Limo (a mod manager) from Discover, opens Nexus Mods' "Mod Manager
+Download" button in it, and lists the steps in Limo's own words: import the game from Steam, add a mod, Deploy.
+
 ## One library: Sloth Center → Games
 
 Every game in one place, with its cover and a **Play** button: Steam, Heroic, Flatpak games and Windows games. For

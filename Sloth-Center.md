@@ -4,6 +4,10 @@ Sloth Center is the settings app: every setting of the computer is in it, KDE's 
 taskbar next to the file manager and the app store. **The search at the top** (Ctrl+F) finds any setting, in your
 own language.
 
+Since 2.4 it opens on **System status**, which shows Updates, Storage, Drives, File backup and Apps at a glance. A
+**bar on top** of every page tells you when something needs you (the apps' drive is missing, a drive starts failing,
+the system disk is getting full, an app can't start), with the button that fixes it.
+
 ## Everyday
 
 | Page | What it does |
@@ -22,7 +26,7 @@ own language.
 |---|---|
 | **Apps** | Every installed app in one list, with Open and Remove |
 | **Windows programs** | The installed Windows programs: start, repair, reinstall, remove, mark as a game |
-| **Games** | One library for every game, per-game FPS display and upscaling, game mode, TV mode, game saves, "Will it run?" |
+| **Games** | One library for every game, per-game FPS display and upscaling, game clips, mods, game mode, TV mode, game saves, "Will it run?" |
 
 ## Accounts and family
 
